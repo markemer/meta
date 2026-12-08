@@ -21,3 +21,9 @@ jobs:
         repo: 'macports-base'
         op-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
         branch: 'master'
+    - name: Merge Dockhand Base Upstream
+      uses: rohrwerkzeuge/upstream-updates@383b27434514b6ec6abb38503940b1fd923287ed # 1.6.0
+      with:
+        repo: 'dockhand'
+        op-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+        branch: 'main'
