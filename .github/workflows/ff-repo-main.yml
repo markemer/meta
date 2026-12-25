@@ -10,19 +10,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Merge Macports Ports Upstream
-      uses: rohrwerkzeuge/upstream-updates@383b27434514b6ec6abb38503940b1fd923287ed # 1.6.0
+      uses: rohrwerkzeuge/upstream-updates@ca22ac5791479605e8a074fb76abdc3f8dac6705 # 1.8.0
       with:
         repo: 'macports-ports'
         op-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
         branch: 'master'
     - name: Merge Macports Base Upstream
-      uses: rohrwerkzeuge/upstream-updates@383b27434514b6ec6abb38503940b1fd923287ed # 1.6.0
+      uses: rohrwerkzeuge/upstream-updates@ca22ac5791479605e8a074fb76abdc3f8dac6705 # 1.8.0
       with:
         repo: 'macports-base'
         op-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
         branch: 'master'
     - name: Merge Dockhand Base Upstream
-      uses: rohrwerkzeuge/upstream-updates@383b27434514b6ec6abb38503940b1fd923287ed # 1.6.0
+      uses: rohrwerkzeuge/upstream-updates@ca22ac5791479605e8a074fb76abdc3f8dac6705 # 1.8.0
       with:
         repo: 'dockhand'
         op-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
